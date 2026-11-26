@@ -186,11 +186,6 @@
       "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/mods/Ksyxis-1.4.3.jar"
     },
     {
-      "name": "L_Enders_Cataclysm-3.16.jar",
-      "sha256": "ac1028f4bfaa2629d80ce3c1f26e28ceec2e6f2aaaac3bb03dd8957856d2e7ca",
-      "url": "https://github.com/darkill631-afk/mods-serveur/releases/download/V1/L_Enders_Cataclysm-3.16.jar"
-    },
-    {
       "name": "Lazr's Lib-1.20-1.1.1.jar",
       "sha256": "0935a08ae878f498f5423daa3f4c2facd78f1056b770fe1411bd16e2cf57ab3a",
       "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/mods/Lazr's%20Lib-1.20-1.1.1.jar"
@@ -1314,6 +1309,38 @@
       "name": "yet_another_config_lib_v3-3.6.6+1.20.1-forge.jar",
       "sha256": "bd05da3d9df29b914165583f1c6dfd918a138996447ff32c0418329824027a8f",
       "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/mods/yet_another_config_lib_v3-3.6.6%2B1.20.1-forge.jar"
+    }
+  ],
+  "files": [
+    {
+      "path": "easy_npc/dialog_options.cfg",
+      "sha256": "8d86903a39aa1699882794da53872cb42ec36909d35cb5f5b9ab01c89772cc8b",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/easy_npc/dialog_options.cfg"
+    },
+    {
+      "path": "easy_npc/npc_base.cfg",
+      "sha256": "d6f6a1b0fa31a9d7fc06952ecc920e4949c49b85a2d4ebab2809f004d2cb1f68",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/easy_npc/npc_base.cfg"
+    },
+    {
+      "path": "easy_npc/render_entity_type_support.cfg",
+      "sha256": "28a6f98a1b550f799d75cc5e3f17f2d770f2cbc6807e886b72900e510f28ed4c",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/easy_npc/render_entity_type_support.cfg"
+    },
+    {
+      "path": "easy_npc/security.cfg",
+      "sha256": "30f0c8b05a339f2d703db801191556917185e7009476371d2c3ec2d96d28aea5",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/easy_npc/security.cfg"
+    },
+    {
+      "path": "easy_npc/spawner_type.cfg",
+      "sha256": "dedb21b2e84cb126c4fcc49494150d8085965a80772df65bfe8803cbd1848bfe",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/easy_npc/spawner_type.cfg"
+    },
+    {
+      "path": "easy_npc/user_defined_npcs.json",
+      "sha256": "03ebf1e09c95de7cae601b38688ba89a153812ff1a6cf08bdad27913e977c016",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/easy_npc/user_defined_npcs.json"
     }
   ]
 }
