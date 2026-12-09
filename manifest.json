@@ -353,9 +353,9 @@
       "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/mods/Bookshelf-Forge-1.20.1-20.2.15.jar"
     },
     {
-      "name": "Byzantine-1.21.1-51.1.jar",
-      "sha256": "9be27c2123d8128b55663b591e91cd90927c9e59de7ad951119afacba7dbfa4c",
-      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/mods/Byzantine-1.21.1-51.1.jar"
+      "name": "Byzantine-1.21.1-51.jar",
+      "sha256": "9af9c37d81e184e98b49f7c5eaae7c55a905877249281271448365b3a4b1d684",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/mods/Byzantine-1.21.1-51.jar"
     },
     {
       "name": "Chunky-1.3.146.jar",
@@ -438,9 +438,9 @@
       "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/mods/ExtraQuests-1.7.0-1.20.1-Forge.jar"
     },
     {
-      "name": "FarmersDelight-1.20.1-1.3.4.jar",
-      "sha256": "34f03eb671ea1ca579b00c98e4541404cb96d1a292014aed9cc5eb45ad8afbce",
-      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/mods/FarmersDelight-1.20.1-1.3.4.jar"
+      "name": "FarmersDelight-1.20.1-1.2.11.jar",
+      "sha256": "9a2db05541f07e15a81d514f4f47627f1c738d0464c1885765aa460117909318",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/mods/FarmersDelight-1.20.1-1.2.11.jar"
     },
     {
       "name": "FarmersStructures-1.0.4-1.20.jar",
@@ -1263,9 +1263,9 @@
       "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/mods/letsdo-wildernature-forge-1.0.6.jar"
     },
     {
-      "name": "lionfishapi-2.7.jar",
-      "sha256": "aa3191415ca5263a86b7baedead2aeaffaa94f093dcd42381e4b258e450130e3",
-      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/mods/lionfishapi-2.7.jar"
+      "name": "lionfishapi-3.0.jar",
+      "sha256": "d2fdaf7e9bc53fde7da4a86ab17018a3ed6c16fc2d46de5054e5a83e2bef7871",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/mods/lionfishapi-3.0.jar"
     },
     {
       "name": "lootr-forge-1.20-0.7.35.94.jar",
