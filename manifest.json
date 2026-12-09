@@ -11,34 +11,304 @@
   },
   "files": [
     {
-      "path": "easy_npc/dialog_options.cfg",
+      "path": "config/easy_npc/dialog_options.cfg",
       "sha256": "8d86903a39aa1699882794da53872cb42ec36909d35cb5f5b9ab01c89772cc8b",
-      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/easy_npc/dialog_options.cfg"
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/dialog_options.cfg"
     },
     {
-      "path": "easy_npc/npc_base.cfg",
+      "path": "config/easy_npc/npc_base.cfg",
       "sha256": "d6f6a1b0fa31a9d7fc06952ecc920e4949c49b85a2d4ebab2809f004d2cb1f68",
-      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/easy_npc/npc_base.cfg"
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/npc_base.cfg"
     },
     {
-      "path": "easy_npc/render_entity_type_support.cfg",
+      "path": "config/easy_npc/render_entity_type_support.cfg",
       "sha256": "28a6f98a1b550f799d75cc5e3f17f2d770f2cbc6807e886b72900e510f28ed4c",
-      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/easy_npc/render_entity_type_support.cfg"
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/render_entity_type_support.cfg"
     },
     {
-      "path": "easy_npc/security.cfg",
+      "path": "config/easy_npc/security.cfg",
       "sha256": "30f0c8b05a339f2d703db801191556917185e7009476371d2c3ec2d96d28aea5",
-      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/easy_npc/security.cfg"
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/security.cfg"
     },
     {
-      "path": "easy_npc/spawner_type.cfg",
+      "path": "config/easy_npc/skin/humanoid/asd.png",
+      "sha256": "5ba01d525dbff3bc80005b2c435d68484baf2cf60325c0b760a20f524cf4b6f0",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/skin/humanoid/asd.png"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid/banker.png",
+      "sha256": "4cbbcf481be0f4db75eacd633568595b57def2a7822380ae777afc3fa69a977e",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/skin/humanoid/banker.png"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid/barber(1).png",
+      "sha256": "cbd8f69429fac6182e8ba1342710f4fd0cc6ba511600c375db55b877517e48aa",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/skin/humanoid/barber(1).png"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid/barber.png",
+      "sha256": "0036d46a8acc8a40a43ff3166e7f5718967dac93fa514e9e56bf2faccc9543e7",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/skin/humanoid/barber.png"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid/blood-cultist.png",
+      "sha256": "3aff7dc29f7009063ac6ac798818e487cef1954205e342d1818fb62fa9b3f2a0",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/skin/humanoid/blood-cultist.png"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid/bourreau.png",
+      "sha256": "93c97bc3c6fae55a398d7cb5e537ea69c86d01a53c181ee588f0937c6faec036",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/skin/humanoid/bourreau.png"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid/butcher.png",
+      "sha256": "8f81cefa65c81a41447a25be36bec8823c9b327af23181b0b1ec7f64ff059c45",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/skin/humanoid/butcher.png"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid/carpenter.png",
+      "sha256": "326fda771b2eccf25a15ee5f9f6d68b2cb5a06e854edfc184693b9d435d018d1",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/skin/humanoid/carpenter.png"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid/cerf.png",
+      "sha256": "a8c3f9b873d38431d1fd8074fa44a80e7b60e3852a69eab02b70ccea9bde9fa9",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/skin/humanoid/cerf.png"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid/circus-guy.png",
+      "sha256": "d89ffa6308ee5b136f5bef0129793b921803ebe3a7cd07d08bc7fb986e135ea7",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/skin/humanoid/circus-guy.png"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid/circus.png",
+      "sha256": "d9dc4192df02c05b5f42276a683ff1a1eaa6a180aa18d4d5c13734a37fda2097",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/skin/humanoid/circus.png"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid/collectionneur.png",
+      "sha256": "d6097abc4ed222f68ccde85058f90896c56a86a3d838583ac493249b12811316",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/skin/humanoid/collectionneur.png"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid/corrompu.png",
+      "sha256": "3bcca64d055f6e842d1a5eb45ea29bf72b6cd75d047822c9a6c25a47ae1735fd",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/skin/humanoid/corrompu.png"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid/dark-fantasy-ranger.png",
+      "sha256": "7a2557319843717deb00e233c316b7f9e96056da6ece965d04f160c71b8402f7",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/skin/humanoid/dark-fantasy-ranger.png"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid/dark-fantasy.png",
+      "sha256": "3eb8b307bcbd4e7c47297c60dcf4902250a74449402df61f1db2a079e4d31c19",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/skin/humanoid/dark-fantasy.png"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid/dutch-soldier.png",
+      "sha256": "465be1240cbcbf6b0690fb52cf6a18d0033b4f10e14e5368cf4339862a29baef",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/skin/humanoid/dutch-soldier.png"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid/Female2.png",
+      "sha256": "e559fd2348edf273d7c26c099d22f39fb87176c3856ad5ba6eed7e09b3ffbecb",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/skin/humanoid/Female2.png"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid/fisherman-for-custom-npcs.png",
+      "sha256": "51ec91d0027e5af9a931389f1757160af0ebc3e5e6418858b4e20964b4afff45",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/skin/humanoid/fisherman-for-custom-npcs.png"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid/french-soldier(1).png",
+      "sha256": "d99a2f674bc7f2d7aaddf6e6be5c1e887b6749931a098a63fc85b5e3eaa14175",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/skin/humanoid/french-soldier(1).png"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid/horror-butcher.png",
+      "sha256": "1852684f67c76e0dbbd4522e425125d41d59244e3f948a4d3e0cc504e761b6b3",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/skin/humanoid/horror-butcher.png"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid/horror-skin.png",
+      "sha256": "802eac680e33b9e062647ab38202af655a60652e480bf03a850af1a548d103f2",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/skin/humanoid/horror-skin.png"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid/humanoid_template.png",
+      "sha256": "b96aee293379a6a60a0e862dc338eb6a14ea31929b4f78d9923eb6b60940106c",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/skin/humanoid/humanoid_template.png"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid/jester.png",
+      "sha256": "10810888c46ebf3bfc4898ec80e97bf2950e2a0bf5469ce28189bf164108c056",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/skin/humanoid/jester.png"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid/medieval-assassin-guy-thief.png",
+      "sha256": "4d3a8122c3aa03b6832fec51fd3390ef41d9d75cc8e2540b8fe4a61657dad104",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/skin/humanoid/medieval-assassin-guy-thief.png"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid/medieval-assassin.png",
+      "sha256": "05d433c01f702ed90b40f33df85fe8d160bea1fa55337534113a41e1ec689ca9",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/skin/humanoid/medieval-assassin.png"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid/medieval-bandit.png",
+      "sha256": "70f0c039183045bb802e011aeaec87e42202b3e4f350eb365efa5158c6d27470",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/skin/humanoid/medieval-bandit.png"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid/medieval-boy-blue.png",
+      "sha256": "fd17ccb43459f4ee9853af15705318b3612e5ed0656137410b42a089a9a833ca",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/skin/humanoid/medieval-boy-blue.png"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid/medieval-man.png",
+      "sha256": "204365e868c79806193b2df87ddb12a8006a1cc43d0f8273005bc2d421af5980",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/skin/humanoid/medieval-man.png"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid/medieval-pirate-girl.png",
+      "sha256": "fcd727135bdaae157222d2c188f38c95e0e2523dca465fff920ff5f8a404b596",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/skin/humanoid/medieval-pirate-girl.png"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid/medieval-witch-secret-girl-skin.png",
+      "sha256": "d9f16962b181f0f08dcf01ac7b3d519f1026c77bdd20ceb6fe9b08bf6a75527e",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/skin/humanoid/medieval-witch-secret-girl-skin.png"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid/medieval-worker.png",
+      "sha256": "0f4e1b67bc7ed83d0071272d11e8479296bd114ef4425d39387f15825d887b7d",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/skin/humanoid/medieval-worker.png"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid/mindy-the-tavern-girl-x3.png",
+      "sha256": "111ee0bffe5e2df70784e94fcac0f1be027c68d03240fe37e56a7fc3a3fbb358",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/skin/humanoid/mindy-the-tavern-girl-x3.png"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid/minecraft-skin-mod-renaissance-noble-gold.png",
+      "sha256": "028a77a1e6123ef28bedc8f644a60401980ee917a2236fdf03a0e9021c3fa958",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/skin/humanoid/minecraft-skin-mod-renaissance-noble-gold.png"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid/moustache tablier.png",
+      "sha256": "87e8dc1dd9e856e6e0011021f3ce76b59b38bb9c40e896cc2fa00dc494eb6af1",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/skin/humanoid/moustache%20tablier.png"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid/noble-le-vritable.png",
+      "sha256": "1a4944c888681c46474fa9c3748605f60b1c3899570b8b8148ff6076a28e3233",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/skin/humanoid/noble-le-vritable.png"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid/nodobird-mysterious-stranger.png",
+      "sha256": "e1a5c9073dc0a35770da4bdb8ea502c5594ba493659bad0f0f3566f1811f7809",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/skin/humanoid/nodobird-mysterious-stranger.png"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid/oceanwolfie-medieval-fixed.png",
+      "sha256": "4bfb4260e0048eecf7a7a1e73080d86158ccd56e3e1c2d4ff0a26e71c53de9be",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/skin/humanoid/oceanwolfie-medieval-fixed.png"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid/old-man.png",
+      "sha256": "cd3b521695c6afa3c100d82ed259241d7b3bdcf677c61171e84ca9cca96b62fb",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/skin/humanoid/old-man.png"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid/old-witch.png",
+      "sha256": "01cd1662d1d5b54a9c95b34b6bf5d02ae99151f8f8642dc3367dcb57e541f2bb",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/skin/humanoid/old-witch.png"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid/peasant.png",
+      "sha256": "7ca7bc240788ae7172d1758b5bf0ad4a56be3103e585fed0a31430fee38f2c15",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/skin/humanoid/peasant.png"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid/piratefem.png",
+      "sha256": "6d7e09af6900db7d584e47b4655ea5d4da6a8d68307f3cbc4f0fc92a7b58abb3",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/skin/humanoid/piratefem.png"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid/plague-doctor.png",
+      "sha256": "fabba7cc945db709d875282bed8057bf92389915557c95308617790e8b420504",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/skin/humanoid/plague-doctor.png"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid/priest 2.png",
+      "sha256": "c828fea824c1ef00291f487af47dc596ab80b7fdac40abb7fc78b8a3aab21941",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/skin/humanoid/priest%202.png"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid/renaissance robe.png",
+      "sha256": "008fda68fda855e14aaa1a8c17397b462035dd0ae45fcbaa5ecbc82262a3f920",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/skin/humanoid/renaissance%20robe.png"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid/scythian-old-hunter.png",
+      "sha256": "da651d88a0a9e8ab35d189f29524232d466c9bdfdf4918dc76879e0bea4c0922",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/skin/humanoid/scythian-old-hunter.png"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid/sir-mustache.png",
+      "sha256": "392e4c04d8578ac64ea2599120bb97b938289be4f5f2379e914d30a2aa422f56",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/skin/humanoid/sir-mustache.png"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid/skin-00hm.png",
+      "sha256": "2523acdb603c795e89696a5d3ed7b6e785a59cfa39afc1c9763a9274834dd1f8",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/skin/humanoid/skin-00hm.png"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid/slave 2.png",
+      "sha256": "beee227912d79f28384384df5683680e9bd7a0f56e62179519b644381f6efbe7",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/skin/humanoid/slave%202.png"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid/slave-girl.png",
+      "sha256": "2f66295ebe57a473cb035eff89bce91dedcd05ef1234503651ee6023cdf7fa52",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/skin/humanoid/slave-girl.png"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid/slave.png",
+      "sha256": "990f962f56cc9bcfef3a9476ce1c5887ad50871312f6490d832be0198a1c58c5",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/skin/humanoid/slave.png"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid/tavern.png",
+      "sha256": "7916e1b9f0e609471af30b2e312bd48c6b1df2d007329fe855f3a80e66dcc8e7",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/skin/humanoid/tavern.png"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid/tavern3.png",
+      "sha256": "7e320f6feb9ad2b8f721076a29384208c790f09a47551a407d653606faa0b388",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/skin/humanoid/tavern3.png"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid/tavernier-barni.png",
+      "sha256": "ea51788a35ba041da77c767eb394c45e0c5d2d51d26ca609aef84e31c11d0407",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/skin/humanoid/tavernier-barni.png"
+    },
+    {
+      "path": "config/easy_npc/skin/humanoid/travelling-botanist.png",
+      "sha256": "65c3ada85aca2432d705c5f0e3c727312ff0a391a01a9e324efd6099270fb245",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/skin/humanoid/travelling-botanist.png"
+    },
+    {
+      "path": "config/easy_npc/spawner_type.cfg",
       "sha256": "dedb21b2e84cb126c4fcc49494150d8085965a80772df65bfe8803cbd1848bfe",
-      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/easy_npc/spawner_type.cfg"
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/spawner_type.cfg"
     },
     {
-      "path": "easy_npc/user_defined_npcs.json",
+      "path": "config/easy_npc/user_defined_npcs.json",
       "sha256": "03ebf1e09c95de7cae601b38688ba89a153812ff1a6cf08bdad27913e977c016",
-      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/easy_npc/user_defined_npcs.json"
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/files/config/easy_npc/user_defined_npcs.json"
     }
   ],
   "mods": [
@@ -198,9 +468,9 @@
       "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/mods/GlitchCore-forge-1.20.1-0.0.1.1.jar"
     },
     {
-      "name": "HundredYearsWar-0.5.4r-fix3-1.20.1-forge.jar",
-      "sha256": "ade57595127ab219a113c1d02660cdbd41609ea8874d11753763f3db5023805b",
-      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/mods/HundredYearsWar-0.5.4r-fix3-1.20.1-forge.jar"
+      "name": "HundredYearsWar-0.8.0r-fix2-1.20.1-forge.jar",
+      "sha256": "70689d2a2d74146e26988b2d3580ee1367e6bb1ad992a167b35416c39ed514a3",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/mods/HundredYearsWar-0.8.0r-fix2-1.20.1-forge.jar"
     },
     {
       "name": "ImmediatelyFast-Forge-1.5.4+1.20.4.jar",
