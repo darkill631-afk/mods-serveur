@@ -488,9 +488,9 @@
       "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/mods/Ksyxis-1.4.3.jar"
     },
     {
-      "name": "L_Enders_Cataclysm-3.16.jar",
-      "sha256": "ac1028f4bfaa2629d80ce3c1f26e28ceec2e6f2aaaac3bb03dd8957856d2e7ca",
-      "url": "https://github.com/darkill631-afk/mods-serveur/releases/download/V1/L_Enders_Cataclysm-3.16.jar"
+      "name": "L_Enders_Cataclysm-3.31.jar",
+      "sha256": "c29dcf940168208517b72f2d9965828b106a6b94cbea55d5001558c69a27b362",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/mods/L_Enders_Cataclysm-3.31.jar"
     },
     {
       "name": "Lazr's Lib-1.20-1.1.1.jar",
@@ -1073,9 +1073,9 @@
       "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/mods/gtbcs_geomancy_plus-1.1.0-1.20.1.jar"
     },
     {
-      "name": "gtbcs_spell_lib-1.4.0-1.20.1.jar",
-      "sha256": "1558dc605336836635fe420c17eec53346d5f2cc4a1085e7edb782c6bb353dbf",
-      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/mods/gtbcs_spell_lib-1.4.0-1.20.1.jar"
+      "name": "gtbcs_spell_lib-3.1.2-1.20.1.jar",
+      "sha256": "7abfce5826f63316f37e6495bb180b940370a76a455dce290f9666b4f94add9e",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/mods/gtbcs_spell_lib-3.1.2-1.20.1.jar"
     },
     {
       "name": "guardvillagers-1.20.1-1.6.17.jar",
@@ -1493,9 +1493,9 @@
       "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/mods/structureessentials-1.20.1-5.0.jar"
     },
     {
-      "name": "structurize-1.20.1-1.0.816.jar",
-      "sha256": "a4dc864c13a825546e09805ce754a4dc8d92919a69b940ce284b546dad4e9699",
-      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/mods/structurize-1.20.1-1.0.816.jar"
+      "name": "structurize-1.20.1-1.0.826.jar",
+      "sha256": "450f8dba5fe69eb49aa3c8cd01436de11dd4285d3522f8af27f57c6d72679320",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/mods/structurize-1.20.1-1.0.826.jar"
     },
     {
       "name": "stylecolonies-1.20.1-1.15.63.jar",
