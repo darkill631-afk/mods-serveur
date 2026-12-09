@@ -333,9 +333,9 @@
       "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/mods/Aquaculture-1.20.1-2.5.7.jar"
     },
     {
-      "name": "Armor of the Ages-forge-1.20.1-1.3.15.jar",
-      "sha256": "1abfc254d0ec223e318bf822e6d396a7c694a65776a5cd9cbfb4b05c0f5aafc8",
-      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/mods/Armor%20of%20the%20Ages-forge-1.20.1-1.3.15.jar"
+      "name": "Armor of the Ages-forge-1.20.1-1.3.16.jar",
+      "sha256": "88768aeb6b003f4644fa8aad34dd6105f0fa1a22a63859181450c42846c2199e",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/mods/Armor%20of%20the%20Ages-forge-1.20.1-1.3.16.jar"
     },
     {
       "name": "BadOptimizations-2.4.1-1.20.1.jar",
@@ -958,9 +958,9 @@
       "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/mods/fabric-api-0.92.6%2B1.11.14%2B1.20.1.jar"
     },
     {
-      "name": "fantasy_armor-forge-1.2.4-1.20.1.jar",
-      "sha256": "60723448eb979d29da51bd6fe71e6ef1b695decd3d91da76f1e970664bf80693",
-      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/mods/fantasy_armor-forge-1.2.4-1.20.1.jar"
+      "name": "fantasy-armor-1.3.1-1.21.11-forge.jar",
+      "sha256": "4cad3fc4209396f25cf3bab1399879989e4bda6d39c11eb1f51c481a95e67adb",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/mods/fantasy-armor-1.3.1-1.21.11-forge.jar"
     },
     {
       "name": "fantasy_weapons-forge-0.4-1.20.1.jar",
