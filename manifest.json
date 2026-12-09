@@ -353,9 +353,9 @@
       "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/mods/Bookshelf-Forge-1.20.1-20.2.15.jar"
     },
     {
-      "name": "Byzantine-1.21.1-51.jar",
-      "sha256": "9af9c37d81e184e98b49f7c5eaae7c55a905877249281271448365b3a4b1d684",
-      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/mods/Byzantine-1.21.1-51.jar"
+      "name": "Byzantine-1.21.1-51.1.jar",
+      "sha256": "9be27c2123d8128b55663b591e91cd90927c9e59de7ad951119afacba7dbfa4c",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/mods/Byzantine-1.21.1-51.1.jar"
     },
     {
       "name": "Chunky-1.3.146.jar",
@@ -438,9 +438,9 @@
       "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/mods/ExtraQuests-1.7.0-1.20.1-Forge.jar"
     },
     {
-      "name": "FarmersDelight-1.20.1-1.2.11.jar",
-      "sha256": "9a2db05541f07e15a81d514f4f47627f1c738d0464c1885765aa460117909318",
-      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/mods/FarmersDelight-1.20.1-1.2.11.jar"
+      "name": "FarmersDelight-1.20.1-1.3.4.jar",
+      "sha256": "34f03eb671ea1ca579b00c98e4541404cb96d1a292014aed9cc5eb45ad8afbce",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/mods/FarmersDelight-1.20.1-1.3.4.jar"
     },
     {
       "name": "FarmersStructures-1.0.4-1.20.jar",
@@ -633,9 +633,9 @@
       "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/mods/Towns-and-Towers-1.12-Fabric%2BForge.jar"
     },
     {
-      "name": "VeggiesDelight-1.20.1-1.9.2.jar",
-      "sha256": "29f1ec010b3411b430ae06a5ce6ab6fa4b0d5e820b567807622d35eda5a24cc3",
-      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/mods/VeggiesDelight-1.20.1-1.9.2.jar"
+      "name": "VeggiesDelight-1.20.1-1.9.3.jar",
+      "sha256": "f4b01c2afe0c662b9fbeef2b8864ec72084bbe93b33fed49515f865b121f4998",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/mods/VeggiesDelight-1.20.1-1.9.3.jar"
     },
     {
       "name": "VisualWorkbench-v8.0.1-1.20.1-Forge.jar",
@@ -1148,14 +1148,14 @@
       "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/mods/ironchest-1.20.1-14.4.4.jar"
     },
     {
-      "name": "irons_lib-1.20.1-1.0.2.1.jar",
-      "sha256": "b1b47a32120e7b85e9fded6ad7d5be2275e1b10b2966f1572a15fdc7b0ee57e8",
-      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/mods/irons_lib-1.20.1-1.0.2.1.jar"
+      "name": "irons_lib-1.20.1-2.4.0.jar",
+      "sha256": "61cd9edddb7838365dcddb9bd0cfafd0d4361de89ea9abbfe6f5d54c6b69a70d",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/mods/irons_lib-1.20.1-2.4.0.jar"
     },
     {
-      "name": "irons_spellbooks-1.20.1-3.4.0.11.jar",
-      "sha256": "254eff137eca438972ef5d52e10e9c1da33b157f5f25d223470ea4a4abf6f2b4",
-      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/mods/irons_spellbooks-1.20.1-3.4.0.11.jar"
+      "name": "irons_spellbooks-1.20.1-3.16.4.jar",
+      "sha256": "fcb035bb4041d4d9b0288da31ee770535c51aa6fa1f79476428e50a116dba20c",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/mods/irons_spellbooks-1.20.1-3.16.4.jar"
     },
     {
       "name": "item-descriptions-2.5.4+1.20.1-forge.jar",
@@ -1283,9 +1283,9 @@
       "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/mods/lukis-grand-capitals-1.1.3.jar"
     },
     {
-      "name": "minecolonies-1.20.1-1.1.1231.jar",
-      "sha256": "becc8cd7a7fac3fd9879bdb0c70b002f8ace36da024aa13ca95f99188818caaf",
-      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/mods/minecolonies-1.20.1-1.1.1231.jar"
+      "name": "minecolonies-1.20.1-1.1.1318.jar",
+      "sha256": "23e2bf1c8da673c43e7064285326b8a291e02771ee60f8d002af9a15efd2c424",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/mods/minecolonies-1.20.1-1.1.1318.jar"
     },
     {
       "name": "mischief_illagers-1.2-forge-1.20.1.jar",
@@ -1463,9 +1463,9 @@
       "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/mods/smallcolonies%201.20.1%20v1.8.jar"
     },
     {
-      "name": "smallships-forge-1.20.1-2.0.0-b1.4.jar",
-      "sha256": "f79a4dcab3e1c8e4d14467cbfa655f4a16e0f0d0901e8f9bde9e3f5e36735eff",
-      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/mods/smallships-forge-1.20.1-2.0.0-b1.4.jar"
+      "name": "smallships-2.0.2-forge-1.20.1.jar",
+      "sha256": "9296279c692e424bbd358bc37170708828ddb4c4f683a2074b5e9dfa867d13c8",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/mods/smallships-2.0.2-forge-1.20.1.jar"
     },
     {
       "name": "sound-physics-remastered-forge-1.20.1-1.5.1.jar",
@@ -1543,9 +1543,9 @@
       "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/mods/towntalk-1.20.1-1.1.0.jar"
     },
     {
-      "name": "traveloptics-4.4.0-1.20.1.jar",
-      "sha256": "2df226b6078604a3abb50c44fb7bb81850cc831548fb3510803ccc5e5430a8bf",
-      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/mods/traveloptics-4.4.0-1.20.1.jar"
+      "name": "traveloptics-7.2.0-1.20.1.jar",
+      "sha256": "10d88807fbe2228c7d96c2b5f65fe19de627404911e9ea0feb4d1dc878179768",
+      "url": "https://raw.githubusercontent.com/darkill631-afk/mods-serveur/main/mods/traveloptics-7.2.0-1.20.1.jar"
     },
     {
       "name": "trotting_wagons-1.0.4.jar",
